@@ -1,0 +1,24 @@
+{
+  "name": "실시간 IoT 센서 모니터링",
+  "short_name": "Sensor Live",
+  "description": "실시간으로 수집되는 온도, 습도, CO 농도를 기반으로 하이브리드 이상 탐지 상태를 모니터링하는 대시보드입니다.",
+  "start_url": "/index.html",
+  "display": "standalone",
+  "background_color": "#0d0e12",
+  "theme_color": "#0d0e12",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "type": "image/png",
+      "sizes": "192x192",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "type": "image/png",
+      "sizes": "512x512",
+      "purpose": "any"
+    }
+  ]
+}
